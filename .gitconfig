@@ -48,9 +48,7 @@
 [remote "origin"]
     prune = true
 [credential]
-    helper = /usr/libexec/git-core/git-credential-libsecret
-    helper = osxkeychain
-    helper = cache
+    helper = "!f() { case \"$(uname -s)\" in Darwin) git credential-osxkeychain \"$@\" ;; Linux) /usr/libexec/git-core/git-credential-libsecret \"$@\" ;; esac; }; f"
 [alias]
     br = branch
     co = checkout
