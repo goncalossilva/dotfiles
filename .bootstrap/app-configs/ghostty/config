@@ -52,7 +52,6 @@ cursor-style = block
 cursor-style-blink = false
 font-family = JetBrains Mono
 font-thicken = 1
-keybind = shift+enter=text:\x16\x0a
 macos-option-as-alt = true
 notify-on-command-finish=unfocused
 scrollback-limit = 512000000
