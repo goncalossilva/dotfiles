@@ -17,6 +17,21 @@
         "acceleration" : 1,
         "disableAcceleration" : true
       }
+    },
+    {
+      "if" : {
+        "device" : {
+          "category" : "mouse",
+          "productID" : "0xc08d",
+          "productName" : "G502 LIGHTSPEED Wireless Gaming Mouse",
+          "serialNumber" : "815099D95FF26474",
+          "vendorID" : "0x46d"
+        }
+      },
+      "pointer" : {
+        "acceleration" : 1,
+        "disableAcceleration" : true
+      }
     }
   ]
 }
